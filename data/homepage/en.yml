@@ -134,9 +134,9 @@ app:
       repo: https://github.com/freewu/free-clac
     - title: Magic Tools
       logo: /images/app/magic-tools.jpg
-      description: A cross-platform toolbox built with Tauri 2 + AntDesign — 161 developer tools in 9 categories.
-      link: https://freewu.github.io/magic-tools/
-      repo: https://github.com/freewu/magic-tools
+      description: "An everyday toolbox built with Taro 4 + React + TypeScript: 44 tools, one codebase for WeChat / Alipay and other mini programs, H5 and Android."
+      link: https://freewu.github.io/magic-tools-taro/
+      repo: https://github.com/freewu/magic-tools-taro
     - title: Network Assistant
       logo: /images/app/network-assistant.png
       description: "A network engineer toolkit built with Flutter: offline command reference and subnet calculation."

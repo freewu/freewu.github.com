@@ -134,9 +134,9 @@ app:
       repo: https://github.com/freewu/free-clac
     - title: Magic Tools
       logo: /images/app/magic-tools.jpg
-      description: 使用 Tauri 2 + AntDesign 開發的跨平台工具集，9 大類 161 款開發者工具。
-      link: https://freewu.github.io/magic-tools/
-      repo: https://github.com/freewu/magic-tools
+      description: 使用 Taro 4 + React + TypeScript 開發的常用工具應用合集，一套程式碼涵蓋微信 / 支付寶等小程式、H5 與 Android，共 44 個工具。
+      link: https://freewu.github.io/magic-tools-taro/
+      repo: https://github.com/freewu/magic-tools-taro
     - title: Network Assistant
       logo: /images/app/network-assistant.png
       description: 使用 Flutter 開發的網路工程師工具集：離線命令速查與子網計算。
