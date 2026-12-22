@@ -64,6 +64,11 @@ project:
       description: A cross-platform RDB client built with Wails v2 + React + Vite, supporting MySQL / PostgreSQL / SQLite / MongoDB / TiDB / Doris.
       link: https://freewu.github.io/db-manager/
       repo: https://github.com/freewu/db-manager
+    - title: Desktop Pet
+      logo: /images/project/desktop-pet.png
+      description: A desktop pet app built with PySide, compatible with Codex Pet.
+      link: https://freewu.github.io/desktop-pet/
+      repo: https://github.com/freewu/desktop-pet
 
 book:
   enable: true
@@ -83,6 +88,11 @@ book:
       description: A hands-on guide to PHP 8 extension development.
       link: https://freewu.github.io/php-extension-cookbook/
       repo: https://github.com/freewu/php-extension-cookbook
+    - title: Nginx Module Cookbook
+      logo: /images/book/nginx-module-cookbook.jpg
+      description: A hands-on guide to Nginx module development.
+      link: https://freewu.github.io/nginx-module-cookbook/
+      repo: https://github.com/freewu/nginx-module-cookbook
 
 app:
   enable: true
@@ -92,6 +102,11 @@ app:
       description: A daily Chinese poetry app built with React Native — one poem a day, with search and favourites.
       link: https://freewu.github.io/daily-poetry/
       repo: https://github.com/freewu/daily-poetry
+    - title: Develop Assistant
+      logo: /images/app/develop-assistant.png
+      description: "A developer toolkit built with Flutter: command reference and dev utilities."
+      link: https://freewu.github.io/develop-assistant/
+      repo: https://github.com/freewu/develop-assistant
     - title: Engineering Assistant
       logo: /images/app/engineering-assistant.png
       description: An engineering calculator toolkit built with Flutter for everyday field and design calculations.
@@ -107,3 +122,13 @@ app:
       description: A cross-platform toolbox built with Tauri 2 + AntDesign — 161 developer tools in 9 categories.
       link: https://freewu.github.io/magic-tools/
       repo: https://github.com/freewu/magic-tools
+    - title: Network Assistant
+      logo: /images/app/network-assistant.png
+      description: "A network engineer toolkit built with Flutter: offline command reference and subnet calculation."
+      link: https://freewu.github.io/network-assistant/
+      repo: https://github.com/freewu/network-assistant
+    - title: Perler Beads Assistant
+      logo: /images/app/perler-beads-assistant.png
+      description: "A perler beads helper built with Flutter: pattern generation, color palettes and history."
+      link: https://freewu.github.io/perler-beads-assistant/
+      repo: https://github.com/freewu/perler-beads-assistant

@@ -64,6 +64,11 @@ project:
       description: 使用 Wails v2 + React + Vite 开发的 RDB 跨平台客户端，支持 MySQL / PostgreSQL / SQLite / MongoDB / TiDB / Doris。
       link: https://freewu.github.io/db-manager/
       repo: https://github.com/freewu/db-manager
+    - title: Desktop Pet
+      logo: /images/project/desktop-pet.png
+      description: 使用 PySide 开发的桌面宠物应用，兼容 Codex Pet。
+      link: https://freewu.github.io/desktop-pet/
+      repo: https://github.com/freewu/desktop-pet
 
 book:
   enable: true
@@ -83,6 +88,11 @@ book:
       description: PHP 8 扩展开发实战手册。
       link: https://freewu.github.io/php-extension-cookbook/
       repo: https://github.com/freewu/php-extension-cookbook
+    - title: Nginx Module Cookbook
+      logo: /images/book/nginx-module-cookbook.jpg
+      description: Nginx 模块开发实战手册。
+      link: https://freewu.github.io/nginx-module-cookbook/
+      repo: https://github.com/freewu/nginx-module-cookbook
 
 app:
   enable: true
@@ -92,6 +102,11 @@ app:
       description: 使用 React Native 开发的每日诗词 APP，每天一首诗，支持检索与收藏。
       link: https://freewu.github.io/daily-poetry/
       repo: https://github.com/freewu/daily-poetry
+    - title: Develop Assistant
+      logo: /images/app/develop-assistant.png
+      description: 使用 Flutter 开发的开发者工具集：命令速查与开发工具。
+      link: https://freewu.github.io/develop-assistant/
+      repo: https://github.com/freewu/develop-assistant
     - title: Engineering Assistant
       logo: /images/app/engineering-assistant.png
       description: 使用 Flutter 开发的工程人员计算工具集，覆盖日常现场与设计计算。
@@ -107,3 +122,13 @@ app:
       description: 使用 Tauri 2 + AntDesign 开发的跨平台工具集，9 大类 161 款开发者工具。
       link: https://freewu.github.io/magic-tools/
       repo: https://github.com/freewu/magic-tools
+    - title: Network Assistant
+      logo: /images/app/network-assistant.png
+      description: 使用 Flutter 开发的网络工程师工具集：离线命令速查与子网计算。
+      link: https://freewu.github.io/network-assistant/
+      repo: https://github.com/freewu/network-assistant
+    - title: Perler Beads Assistant
+      logo: /images/app/perler-beads-assistant.png
+      description: 使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录。
+      link: https://freewu.github.io/perler-beads-assistant/
+      repo: https://github.com/freewu/perler-beads-assistant
