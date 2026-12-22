@@ -11,7 +11,7 @@
 {{- $page := .page -}}
 {{- $mode := .mode -}}
 {{- $cur := $page.RelPermalink -}}
-{{- $icons := site.Data.icons | default dict -}}
+{{- $icons := hugo.Data.icons | default dict -}}
 {{- range site.Menus.main -}}
   {{- $url := .URL -}}
   {{- $isExternal := hasPrefix $url "http" -}}
