@@ -69,6 +69,21 @@ project:
       description: A desktop pet app built with PySide, compatible with Codex Pet.
       link: https://freewu.github.io/desktop-pet/
       repo: https://github.com/freewu/desktop-pet
+    - title: Develop Assistant
+      logo: /images/project/develop-assistant.png
+      description: "A Flutter toolbox for developers: 97 offline command cheat sheets (14,304 commands) plus 114 built-in codec, crypto, hash, value and network tools."
+      link: https://freewu.github.io/develop-assistant/
+      repo: https://github.com/freewu/develop-assistant
+    - title: Network Assistant
+      logo: /images/project/network-assistant.png
+      description: "An offline-first Flutter toolbox for network engineers: 57 networking and ops tools, 34 offline command cheat sheets (4,589 commands) and an offline IEEE OUI vendor database."
+      link: https://freewu.github.io/network-assistant/
+      repo: https://github.com/freewu/network-assistant
+    - title: Perler Beads Assistant
+      logo: /images/project/perler-beads-assistant.png
+      description: A Flutter app that turns images into perler bead patterns, with six brand color charts, manual editing and a local pattern history.
+      link: https://freewu.github.io/perler-beads-assistant/
+      repo: https://github.com/freewu/perler-beads-assistant
 
 book:
   enable: true

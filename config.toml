@@ -141,6 +141,27 @@ defaultContentLanguageInSubdir = false
     URL = "https://freewu.github.io/desktop-pet/"
     weight = 6
 
+  [[menu.main]]
+    name = "Develop Assistant"
+    identifier = "develop-assistant"
+    parent = "projects"
+    URL = "https://freewu.github.io/develop-assistant/"
+    weight = 7
+
+  [[menu.main]]
+    name = "Network Assistant"
+    identifier = "network-assistant"
+    parent = "projects"
+    URL = "https://freewu.github.io/network-assistant/"
+    weight = 8
+
+  [[menu.main]]
+    name = "Perler Beads Assistant"
+    identifier = "perler-beads-assistant"
+    parent = "projects"
+    URL = "https://freewu.github.io/perler-beads-assistant/"
+    weight = 9
+
   # ── 二级菜单：Books ─────────────────────────────────────────────
   [[menu.main]]
     name = "Books"

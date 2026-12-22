@@ -69,6 +69,21 @@ project:
       description: 使用 PySide 开发的桌面宠物应用，兼容 Codex Pet。
       link: https://freewu.github.io/desktop-pet/
       repo: https://github.com/freewu/desktop-pet
+    - title: 开发助手
+      logo: /images/project/develop-assistant.png
+      description: 使用 Flutter 开发的开发者工具箱：97 部离线命令速查（14304 条命令），外加 114 个内置编解码 / 加解密 / 哈希 / 值计算 / 网络工具。
+      link: https://freewu.github.io/develop-assistant/
+      repo: https://github.com/freewu/develop-assistant
+    - title: 网工助手
+      logo: /images/project/network-assistant.png
+      description: 使用 Flutter 开发的离线优先网络工程师工具箱：57 个网络与运维工具、34 部离线命令速查（4589 条命令）以及离线 IEEE OUI 厂商数据库。
+      link: https://freewu.github.io/network-assistant/
+      repo: https://github.com/freewu/network-assistant
+    - title: 拼豆助手
+      logo: /images/project/perler-beads-assistant.png
+      description: 使用 Flutter 开发的拼豆助手：上传图片生成拼豆图纸，内置六套品牌色卡，支持手工修图与本地图纸历史。
+      link: https://freewu.github.io/perler-beads-assistant/
+      repo: https://github.com/freewu/perler-beads-assistant
 
 book:
   enable: true
