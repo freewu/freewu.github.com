@@ -9,3 +9,18 @@ desktop-pet: /images/icon/desktop-pet.png
 develop-assistant: /images/icon/develop-assistant.png
 network-assistant: /images/icon/network-assistant.png
 perler-beads-assistant: /images/icon/perler-beads-assistant.png
+
+# Apps 下拉（app- 前缀 = config.toml 里 Apps 子项的 identifier）
+app-daily-poetry: /images/icon/app-daily-poetry.png
+app-develop-assistant: /images/icon/develop-assistant.png
+app-engineering-assistant: /images/icon/app-engineering-assistant.png
+app-free-clac: /images/icon/app-free-clac.png
+app-magic-tools: /images/icon/app-magic-tools.png
+app-network-assistant: /images/icon/network-assistant.png
+app-perler-beads-assistant: /images/icon/perler-beads-assistant.png
+
+# Books 下拉（各书站点的 favicon）
+chrome-extension-cookbook-v3: /images/icon/chrome-extension-cookbook-v3.png
+vscode-extension-cookbook: /images/icon/vscode-extension-cookbook.png
+php-extension-cookbook: /images/icon/php-extension-cookbook.png
+nginx-module-cookbook: /images/icon/nginx-module-cookbook.png

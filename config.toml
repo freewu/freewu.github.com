@@ -171,24 +171,28 @@ defaultContentLanguageInSubdir = false
 
   [[menu.main]]
     name = "Chrome Extension Cookbook V3"
+    identifier = "chrome-extension-cookbook-v3"
     parent = "books"
     URL = "https://freewu.github.io/chrome-extension-cookbook-v3/"
     weight = 1
 
   [[menu.main]]
     name = "VSCode Extension Cookbook"
+    identifier = "vscode-extension-cookbook"
     parent = "books"
     URL = "https://freewu.github.io/vscode-extension-cookbook/"
     weight = 2
 
   [[menu.main]]
     name = "PHP8 Extension Cookbook"
+    identifier = "php-extension-cookbook"
     parent = "books"
     URL = "https://freewu.github.io/php-extension-cookbook/"
     weight = 3
 
   [[menu.main]]
     name = "Nginx Module Cookbook"
+    identifier = "nginx-module-cookbook"
     parent = "books"
     URL = "https://freewu.github.io/nginx-module-cookbook/"
     weight = 4

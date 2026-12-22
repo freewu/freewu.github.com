@@ -88,7 +88,7 @@ just status          # 查看改动与最近提交
 ## 导航与图标
 
 - **顶部导航支持两级菜单**：`config.toml` 的 `[[menu.main]]` 中，父级用 `identifier = "projects"`（`URL = "#"` 表示只展开不跳转），子项用 `parent = "projects"` 关联；外部链接（`https://...`）会新窗口打开。渲染在 `themes/hugo-developer-portfolio/layouts/partials/menu.html`：桌面端用 UIkit 下拉（`uk-navbar-dropdown`），手机侧边栏用 `uk-nav-sub` 二级列表。新增子项只需加一条带 `parent` 的菜单项。
-- **菜单图标**：`data/icons.yml` 以菜单项 `identifier` 为键配置图标路径，`partials/menu.html` 会在下拉菜单与手机侧边栏里渲染 18×18 小图标（目前用于 Projects 的 5 个子项）。新增带图标的菜单项：在 `config.toml` 给子项加 `identifier`，再到 `data/icons.yml` 加一行即可。
+- **菜单图标**：`data/icons.yml` 以菜单项 `identifier` 为键配置图标路径，`partials/menu.html` 会在下拉菜单与手机侧边栏里渲染 18×18 小图标（Projects 用项目 icon、Apps 用应用 icon、Books 用各书站点 favicon）。新增带图标的菜单项：在 `config.toml` 给子项加 `identifier`，再到 `data/icons.yml` 加一行即可。
 - **图片路径统一用绝对路径**（`/images/...`）：站点是多语言且语言有子目录（`/zh-cn/`、`/zh-hant/`），`./images/...` 这类相对路径会解析成 `/zh-cn/images/...` 导致 404。data/内容里的图片路径、模板里的 `img src` 都要写 `/images/` 或以 `relURL` 输出。
 - **网站图标（favicon）**：源图是仓库根目录的 `logo.png`（正方形，2048x2048）。改动图标后执行 `just favicon` 重新生成 `static/favicon.ico`、`favicon-16x16.png`、`favicon-32x32.png`、`apple-touch-icon.png`、`android-chrome-{192,512}.png`、`site.webmanifest`（脚本：`scripts/gen-favicon.py`，需 Pillow），然后 `just build` 同步到 `docs/`。引用位置：主题 `partials/head.html`。
 
