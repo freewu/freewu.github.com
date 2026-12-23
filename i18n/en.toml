@@ -34,3 +34,8 @@ website = "Website"
 github = "GitHub"
 
 switch_language = "Language"
+
+# Desktop Pet Hub 推广横幅
+promo_pet_hub_title = "Desktop Pet Hub"
+promo_pet_hub_desc = "Browse 12,000+ Codex desktop pets from seven sites — search, filter and copy sprites."
+promo_pet_hub_cta = "Visit ↗"

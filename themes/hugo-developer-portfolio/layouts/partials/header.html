@@ -1,3 +1,15 @@
+{{- /* 顶部推广横幅：Desktop Pet Hub（每个页面顶部都显示） */ -}}
+<a class="promo-banner" href="https://pet-hub.bluefrog.vip/" target="_blank" rel="noopener">
+    <span class="promo-banner-inner">
+        <img src="{{ "images/icon/pet-hub.png" | relURL }}" alt="Desktop Pet Hub">
+        <span class="promo-banner-text">
+            <strong>{{ i18n "promo_pet_hub_title" }}</strong>
+            <span class="promo-banner-desc">{{ i18n "promo_pet_hub_desc" }}</span>
+        </span>
+        <span class="promo-banner-cta">{{ i18n "promo_pet_hub_cta" }}</span>
+    </span>
+</a>
+
 <div uk-sticky="sel-target: .uk-navbar-container; cls-active: uk-navbar-sticky; bottom: #transparent-sticky-navbar">
     <nav class="uk-navbar-container uk-margin" uk-navbar="mode: click;" style="padding-right: 3rem">
         <div class="uk-navbar-right">

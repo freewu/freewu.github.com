@@ -34,3 +34,8 @@ website = "網站"
 github = "GitHub"
 
 switch_language = "切換語言"
+
+# Desktop Pet Hub 推廣橫幅
+promo_pet_hub_title = "Desktop Pet Hub"
+promo_pet_hub_desc = "收錄 7 個站點 12,000+ 隻 Codex 桌面寵物，支援搜尋、篩選與複製精靈圖。"
+promo_pet_hub_cta = "立即造訪 ↗"
